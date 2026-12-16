@@ -1,0 +1,16 @@
+{
+  "product": "NEXUS SENTINEL AI",
+  "version": "1.2.0",
+  "url": "https://github.com/yunusemreyildirim66/nexus-sentinel-ai-guncelleme/raw/main/NEXUS-SENTINEL-AI-Kurulum.exe",
+  "size": 79248978,
+  "sha256": "6224d37b911627b3736f8fe96e081e6ef02c6a628637776ff1b10160ded3e37b",
+  "published": "2026-12-16T13:11:27+00:00",
+  "notes": [
+    "Giriş ekranı, Authenticator ve beni hatırla",
+    "Zararlı ve +18 site engelleme (DoH ile)",
+    "Korsan yazılım denetçisi (sadece raporlar)",
+    "NEXUS kendi imzalı dosyalarını tanıyor",
+    "Uygulama içinden güncelleme ve kaldırma"
+  ],
+  "signature": "MEYCIQDChT70yVZ+QoYmbMop9wyWlV0E3aUW/XJB2PluYUrCZAIhAM2ZREjFNwaWlHGwBONL4nYmk1oBKR2ZSguz5GyNIGU0"
+}
