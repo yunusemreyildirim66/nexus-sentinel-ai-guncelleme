@@ -1,13 +1,13 @@
 {
   "product": "NEXUS SENTINEL AI",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "url": "https://github.com/yunusemreyildirim66/nexus-sentinel-ai-guncelleme/raw/main/NEXUS-SENTINEL-AI-Kurulum.exe",
-  "size": 79336530,
-  "sha256": "ef8b774fc15662f99aaf4840779ed114652d8b563e669babebc67129f6d56eee",
-  "published": "2026-12-16T17:02:39+00:00",
+  "size": 79343700,
+  "sha256": "f531f1bd77d7d75a2f3da915ad7e97e673123d9a5a91116156bef76146dfe498",
+  "published": "2026-12-16T17:14:14+00:00",
   "notes": [
-    "İstenmeyen program (PUA) tespiti seçeneği",
-    "ClamAV tespitleri doğru adlandırılıyor, günlük temizlendi"
+    "Bulut itibar sorgusu: yeni zararlılar imza beklemeden tanınır (yalnızca dosya özeti sorulur)",
+    "Aynı adla yeniden inen zararlı dosya artık her seferinde yakalanıyor"
   ],
-  "signature": "MEYCIQDqefDh86A+PCi7s9IcuQZzDckU0Evp4zCaQtQ9hLgnJgIhAIXKnIjUUn/H44lLVSgR2g7VwTaEc6546FDvDXqEsTV7"
+  "signature": "MEYCIQDPNl5LX4IPep/dNsPBnvnviTVI/0/tRz+BjmSqDlX/ZgIhANvITf8WIj2GXz1YZWPDXRKNkKTx5fnBcChOXeVRPVRP"
 }
