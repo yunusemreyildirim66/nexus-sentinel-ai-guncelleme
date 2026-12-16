@@ -1,13 +1,15 @@
 {
   "product": "NEXUS SENTINEL AI",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "url": "https://github.com/yunusemreyildirim66/nexus-sentinel-ai-guncelleme/raw/main/NEXUS-SENTINEL-AI-Kurulum.exe",
-  "size": 79249491,
-  "sha256": "bfd8f403e5029f708f957c45ec349f6cd1339056ce2b20f533d123bba84febc1",
-  "published": "2026-12-16T15:58:38+00:00",
+  "size": 79334994,
+  "sha256": "c0ef734c1d31f7516b9aad76829600bfcf2783363813ef09861467b05ba96892",
+  "published": "2026-12-16T16:40:15+00:00",
   "notes": [
-    "Otomatik güncelleme denetimi düzeltildi",
-    "NEXUS'un kendi kurulum dosyası için eski sürümlerden kalan yanlış alarmlar kapatılıyor"
+    "ClamAV virüs motoru desteği (Güncelleme Merkezi'nden kurulur)",
+    "Site engelleme: tarayıcı ayarları da yazılıyor, durum gerçek testle gösteriliyor",
+    "Web Koruma uzantısı kurulumla geliyor: sahte, bahis ve +18 siteler",
+    "Site incelemesi varsayılan açık; +18 ve bahis siteleri tanınıyor"
   ],
-  "signature": "MEUCIHRGk3euFRfnUVD8aRtnxNwkgNP8t0NIYaHa3BifDbqeAiEAkTf+82dXWcTpW+TKpE7Zgg+UELF7ZI2eD1uF/m+a2uE="
+  "signature": "MEQCIEU1VkVnDXnYc6rUgIcBO3+h+XptPBvtgx+dWEVtkUHYAiAuvVkr42e+TY8UD4eTFlSP00+pGSdmlyt2mcZ9tJXTHQ=="
 }
